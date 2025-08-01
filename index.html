@@ -1,0 +1,730 @@
+<body>
+  <div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spattio Labs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lexend:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.site-header {
+    background-color: var(--color-background-light);
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #e5e5e5;
+  }
+  .header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .logo img {
+    width: 137px;
+    height: auto;
+  }
+  .main-nav ul {
+    display: flex;
+    gap: 32px;
+  }
+  .main-nav a {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+    transition: color 0.3s;
+  }
+  .main-nav a:hover {
+    color: var(--color-primary);
+  }
+  .btn-contact {
+    background-color: var(--color-primary);
+    color: var(--color-background-light);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 27px;
+    padding: 8px 20px;
+    border-radius: 100px;
+    border: 1px solid var(--color-primary);
+    transition: background-color 0.3s, color 0.3s;
+  }
+  .btn-contact:hover {
+    background-color: var(--color-background-light);
+    color: var(--color-primary);
+  }
+  @media (max-width: 991px) {
+    .main-nav {
+      display: none;
+    }
+    .header-container {
+      padding: 0 20px;
+    }
+  }
+
+/* CSS for section section:hero */
+.hero-section {
+    background-color: var(--color-background-light);
+  }
+  .hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 80px;
+  }
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    text-align: center;
+    max-width: 768px;
+  }
+  .hero-title {
+    font-family: var(--font-family-heading);
+    font-weight: 700;
+    font-size: 84px;
+    line-height: 1;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+  .hero-subtitle {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .video-placeholder {
+    position: relative;
+    width: 100%;
+    max-width: 1280px;
+    aspect-ratio: 16 / 9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .video-thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+  }
+  .play-button {
+    position: absolute;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+  }
+  .play-button img {
+    width: 64px;
+    height: 64px;
+  }
+  @media (max-width: 767px) {
+    .hero-title {
+      font-size: 48px;
+    }
+    .hero-subtitle {
+      font-size: 18px;
+    }
+  }
+
+/* CSS for section section:why-spattio */
+.why-spattio-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .why-spattio-content h2 {
+    font-family: var(--font-family-heading);
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+  .why-spattio-content > p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .questions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 8px;
+  }
+  .questions-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .questions-list li img {
+    width: 24px;
+    height: 24px;
+    margin-top: 1.5px;
+  }
+  .questions-list li p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+    flex: 1;
+  }
+  .why-spattio-image img {
+    border-radius: 16px;
+    width: 100%;
+  }
+
+/* CSS for section section:llms-powerful */
+.llms-image img {
+    border-radius: 16px;
+    width: 100%;
+  }
+  .llms-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    justify-content: center;
+  }
+  .llms-content h2 {
+    font-family: var(--font-family-heading);
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+  .llms-content > p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .llms-sub-content {
+    display: flex;
+    gap: 24px;
+    padding-top: 16px;
+  }
+  .sub-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .sub-item h3 {
+    font-family: var(--font-family-heading);
+    font-size: 26px;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+  .sub-item p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  @media (max-width: 991px) {
+    .llms-layout {
+      grid-template-areas: "content" "image";
+    }
+    .llms-image {
+      grid-area: image;
+    }
+    .llms-content {
+      grid-area: content;
+    }
+  }
+  @media (max-width: 767px) {
+    .llms-sub-content {
+      flex-direction: column;
+    }
+  }
+
+/* CSS for section section:what-we-build */
+.text-center {
+    text-align: center;
+  }
+  .section-title {
+    font-family: var(--font-family-heading);
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: -0.01em;
+    margin: 0 0 80px 0;
+  }
+  .features-grid {
+    text-align: left;
+  }
+  .feature-item {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .feature-item img {
+    width: 48px;
+    height: 48px;
+  }
+  .feature-item h3 {
+    font-family: var(--font-family-heading);
+    font-size: 32px;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+  .feature-item p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  @media (max-width: 991px) {
+    .section-title {
+      margin-bottom: 48px;
+    }
+  }
+
+/* CSS for section section:new-infrastructure */
+.infra-content {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+  .infra-content h2 {
+    font-family: var(--font-family-heading);
+    font-size: 60px;
+    line-height: 1;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+  .infra-content p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .infra-image img {
+    border-radius: 16px;
+    width: 100%;
+  }
+  @media (max-width: 767px) {
+    .infra-content h2 {
+      font-size: 40px;
+    }
+  }
+
+/* CSS for section section:empowering-developers */
+.empowering-title {
+    max-width: 768px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+/* CSS for section section:ai-knows */
+.card-item {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    text-align: center;
+  }
+  .card-item img {
+    border-radius: 16px;
+    width: 100%;
+    aspect-ratio: 395 / 240;
+    object-fit: cover;
+  }
+  .card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .card-content h3 {
+    font-family: var(--font-family-heading);
+    font-size: 32px;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+  .card-content p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+  }
+
+/* CSS for section section:contact */
+.contact-grid {
+    align-items: flex-start;
+  }
+  .contact-item {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .contact-item img {
+    width: 48px;
+    height: 48px;
+  }
+  .contact-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .contact-content h3 {
+    font-family: var(--font-family-heading);
+    font-size: 40px;
+    line-height: 1;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+  .contact-content p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .contact-link {
+    font-size: 18px;
+    line-height: 1.5;
+    text-decoration: underline;
+  }
+
+/* CSS for section section:footer */
+.site-footer {
+    background-color: var(--color-background-light);
+    padding: 80px 0;
+  }
+  .footer-container {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+  }
+  .footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+  }
+  .footer-logo img {
+    width: 150px;
+  }
+  .footer-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px;
+  }
+  .footer-nav a {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+  .social-links a {
+    display: block;
+  }
+  .social-links img {
+    width: 24px;
+    height: 24px;
+  }
+  .footer-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+  .footer-divider {
+    border: none;
+    height: 2px;
+    background-color: var(--color-text);
+    margin: 0;
+  }
+  .footer-credits {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .legal-links {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  @media (max-width: 1200px) {
+    .footer-top {
+      flex-direction: column;
+      gap: 40px;
+    }
+    .footer-nav {
+      order: 1;
+    }
+    .footer-logo {
+      order: 0;
+    }
+    .social-links {
+      order: 2;
+    }
+  }
+  @media (max-width: 767px) {
+    .footer-credits {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .legal-links {
+      justify-content: center;
+    }
+  }
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header id="header" class="site-header">
+  <div class="container header-container">
+    <a href="#" class="logo">
+      <img src="images/1ea57800cdc6c95576352463bba3af1ecfc96df0.png" alt="Spattio Labs Logo">
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#why-spattio">Why Spattio</a></li>
+        <li><a href="#what-we-build">How it works</a></li>
+        <li><a href="#">Platform</a></li>
+        <li><a href="#">Solutions</a></li>
+        <li><a href="#">Use Cases</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="btn-contact">Contact Us</a>
+  </div>
+</header>
+<section id="hero" class="hero-section section-padding">
+  <div class="container hero-container">
+    <div class="hero-content">
+      <h1 class="hero-title">REAL-WORLD INTELLIGENCE FOR AI AGENTS</h1>
+      <p class="hero-subtitle">Spattio gives AI eyes, memory, and a map, so your copilots work with time, place, and truth.<br><br>No GIS skills needed.<br><br>LangChain helps agents think. Spattio helps them understand the real world.</p>
+    </div>
+    <div class="video-placeholder" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+  <iframe 
+    src="https://www.youtube.com/embed/M-oHYqkBaXY" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+    allowfullscreen 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+  </iframe>
+</div>
+  </div>
+</section>
+<section id="why-spattio" class="section-padding" style="background-color: var(--color-background-grey);">
+  <div class="container">
+    <div class="grid-2-col">
+      <div class="why-spattio-content">
+        <h2>Why Spattio?</h2>
+        <p>LLMs are smart, but blind. They can write your email…<br><br>But they can’t answer:</p>
+        <ul class="questions-list">
+          <li>
+            <img src="images/9204_61946.svg" alt="Icon">
+            <p>When did shipping delays spike in Amazon’s SoCal network between May 6–9, 2025?</p>
+          </li>
+          <li>
+            <img src="images/9204_61950.svg" alt="Icon">
+            <p>When did air quality drop below safe levels in Denver during the third week of January 2024?</p>
+          </li>
+          <li>
+            <img src="images/9204_61954.svg" alt="Icon">
+            <p>Where were EV chargers offline in Texas on Tuesday, March 12th, 2024?</p>
+          </li>
+          <li>
+            <img src="images/9204_61958.svg" alt="Icon">
+            <p>Which neighborhoods in Santa Rosa were evacuated first during the wildfire on August 17th, 2023?</p>
+          </li>
+          <li>
+            <img src="images/9204_61962.svg" alt="Icon">
+            <p>Where did rainfall exceed 200mm in Lagos between April 1st and June 30th, 2024?</p>
+          </li>
+          <li>
+            <img src="images/9204_61966.svg" alt="Icon">
+            <p>When did port congestion in Singapore trigger rerouting from June 10–15, 2025?</p>
+          </li>
+        </ul>
+      </div>
+      <div class="why-spattio-image">
+        <img src="images/ad46c1bc732e1821b0d81fe098dbf27d5a3fadbe.png" alt="Map showing data unavailability">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="llms-powerful" class="section-padding" style="background-color: var(--color-background-grey);">
+  <div class="container">
+    <div class="grid-2-col llms-layout">
+      <div class="llms-image">
+        <img src="images/578f1b8cb0a16f92db17634bffa45afb71f987c2.png" alt="Comparison of ChatGPT and Spattio interfaces">
+      </div>
+      <div class="llms-content">
+        <h2>LLMs Are Powerful</h2>
+        <p>But they’re blind to time, location, and context.</p>
+        <div class="llms-sub-content">
+          <div class="sub-item">
+            <h3>As OpenAI admit</h3>
+            <p>“ChatGPT can make mistakes. Check important info.”<br><br>That’s fine for fiction.<br><br>But not for climate, logistics, infrastructure, or business ops.</p>
+          </div>
+          <div class="sub-item">
+            <h3>Our Solution</h3>
+            <p>Spattio gives AI real-time awareness of where and when things happen, so your copilots make decisions based on facts, not guesses.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="what-we-build" class="section-padding">
+  <div class="container text-center">
+    <h2 class="section-title">What We’re Building</h2>
+    <div class="grid-3-col features-grid">
+      <div class="feature-item">
+        <img src="images/9204_62718.svg" alt="Analytics icon">
+        <h3>Get real answers to real events</h3>
+        <p>Spattio helps teams make smarter decisions by answering complex questions with live environmental and geospatial data.</p>
+      </div>
+      <div class="feature-item">
+        <img src="images/9204_62722.svg" alt="Data alert icon">
+        <h3>Monitor climate risks in real time</h3>
+        <p>From flash floods to heatwaves, Spattio alerts you when and where conditions shift, so you can act fast.</p>
+      </div>
+      <div class="feature-item">
+        <img src="images/9204_62726.svg" alt="Stack icon">
+        <h3>Plug into your existing tools</h3>
+        <p>Use Spattio with your current dashboards, agents, or automations. No rip-and-replace, just smarter results.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="new-infrastructure" class="section-padding">
+  <div class="container">
+    <div class="grid-2-col">
+      <div class="infra-content">
+        <h2>The New Infrastructure for Context-Aware AI</h2>
+        <p>We’re rethinking how AI interacts with the real world.<br><br>Spattio adds a spatio-temporal query layer and a plugin-ready core, so your AI can connect to sensors, APIs, and live data streams in real time.<br><br>The result?<br><br>Agents that don’t just talk, they see, sync, and respond with context.</p>
+      </div>
+      <div class="infra-image">
+        <img src="images/bbdd22bc39080a05f84b3d17e3f9f75a088d88ef.png" alt="Developer working on a computer with complex data visualization">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="empowering-developers" class="section-padding" style="background-color: var(--color-background-grey);">
+  <div class="container text-center">
+    <h2 class="section-title empowering-title">Empowering Developers, AI Teams, Enterprises, and Researchers with Real-World Insights</h2>
+    <div class="grid-3-col features-grid">
+      <div class="feature-item">
+        <img src="images/9204_62854.svg" alt="Teams icon">
+        <h3>Transform How Teams Use Time + Location Data</h3>
+        <p>Spattio helps teams surface the insights buried in complex, real-world signals.</p>
+      </div>
+      <div class="feature-item">
+        <img src="images/9204_62858.svg" alt="Tools icon">
+        <h3>Custom Tools for Real-World Developers</h3>
+        <p>Build agents and apps that reason with space and time, not just tokens.</p>
+      </div>
+      <div class="feature-item">
+        <img src="images/9204_62862.svg" alt="Copilot icon">
+        <h3>Smarter Copilots for AI Teams</h3>
+        <p>Give your copilots spatial awareness and real-time memory for better decisions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="ai-knows" class="section-padding" style="background-color: var(--color-background-grey);">
+  <div class="container text-center">
+    <h2 class="section-title">AI That Knows What’s Happening, And Where</h2>
+    <div class="grid-3-col">
+      <div class="card-item">
+        <img src="images/70b820f6f6a87d5db39812a4b1911a827f5e8c07.png" alt="Team collaborating on a project">
+        <div class="card-content">
+          <h3>Transform Your Operations with Custom Copilots and Dashboards</h3>
+          <p>Spattio empowers you to create tailored copilots and dashboards that deliver actionable insights.</p>
+        </div>
+      </div>
+      <div class="card-item">
+        <img src="images/80140164f644eb4f9e7c373acc7c521436e56878.png" alt="Person working in a modern office">
+        <div class="card-content">
+          <h3>Streamline Workflows with Advanced Agent Toolchains and Automations</h3>
+          <p>Integrate seamlessly with existing tools to automate processes and enhance efficiency.</p>
+        </div>
+      </div>
+      <div class="card-item">
+        <img src="images/7cf09680fc989066a9029a9a53c53ba00240bf03.png" alt="Person smiling and working on a laptop">
+        <div class="card-content">
+          <h3>Stay Informed with Real-Time Alerting and Spatial Data Pipelines</h3>
+          <p>Receive timely alerts and insights to make informed decisions in real-time.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="contact" class="section-padding">
+  <div class="container">
+    <div class="grid-3-col contact-grid">
+      <div class="contact-item">
+        <img src="images/9204_63005.svg" alt="Email icon">
+        <div class="contact-content">
+          <h3>Email</h3>
+          <p>We’d love to hear from you! Reach out anytime.</p>
+          <a href="mailto:founder@spattio.com" class="contact-link">founder@spattio.com</a>
+        </div>
+      </div>
+      <div class="contact-item">
+        <img src="images/9204_63013.svg" alt="Phone icon">
+        <div class="contact-content">
+          <h3>Let’s Talk</h3>
+          <p>We’re happy to discuss collaborations, co-investment, or new ideas, just drop a line.</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <img src="images/9204_63021.svg" alt="Location icon">
+        <div class="contact-content">
+          <h3>Where We Build</h3>
+          <p>Based in California.</p>
+          <p>Building globally.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer id="footer" class="site-footer">
+  <div class="container footer-container">
+    <div class="footer-top">
+      <a href="#" class="footer-logo">
+        <img src="images/1ea57800cdc6c95576352463bba3af1ecfc96df0.png" alt="Spattio Labs Logo">
+      </a>
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#why-spattio">Why Spattio</a></li>
+          <li><a href="#what-we-build">How it Works</a></li>
+          <li><a href="#">Platform</a></li>
+          <li><a href="#">Solutions</a></li>
+          <li><a href="#">Use Cases</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/company/spattio-labs/" target="_blank" rel="noopener noreferrer">
+          <img src="images/9204_62590.svg" alt="LinkedIn icon">
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <hr class="footer-divider">
+      <div class="footer-credits">
+        <span>© 2025 Spattio. All rights reserved.</span>
+        <div class="legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+  </div>
+</body>
